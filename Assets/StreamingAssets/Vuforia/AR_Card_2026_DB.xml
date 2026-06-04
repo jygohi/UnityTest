@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="birthday_people" size="0.190000 0.126667" />
+    <ImageTarget name="tearice_2" size="0.215000 0.122730" />
+  </Tracking>
+</QCARConfig>
